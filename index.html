@@ -258,6 +258,11 @@ body{
 </div>
 
 <script>
+/* Menyu həmişə təzə açılsın (köhnə keş görünməsin) */
+document.querySelectorAll('.menu').forEach(a => {
+  a.href = a.getAttribute('href') + '?v=' + Date.now();
+});
+
 /* 3D tilt + cursor-following light */
 const cards = document.querySelectorAll('.menu');
 const canHover = window.matchMedia('(hover:hover)').matches;
